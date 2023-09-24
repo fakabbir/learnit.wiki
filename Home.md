@@ -1,5 +1,11 @@
 Welcome to the learnit wiki!
 
+**Tools that came out**
+* Logo: https://myfreelogomaker.com/brandkit/149897555/logo-files
+
+
+***
+
 Daily Logs for the project
 **Day 1: 21 Oct**
 * Started to think about the concept and learn about next js, what are the frameworks best suited
@@ -16,3 +22,4 @@ Daily Logs for the project
 **Day 4 24 Oct**
 * Adds authentication and pushed the website with changes like adding logo, authentication.
 * The important stuff done was choosing the right auth mechanism.
+
